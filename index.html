@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Christmas Exchange Gift Slot Machine</title>
+  <title>It's Gift Time!</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
   <link id="google-fonts-link" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
@@ -571,11 +571,7 @@
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
     import { getDatabase, ref, onValue, set } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
 
-    // =========================================================================
-    // SELF-HOSTING FIREBASE CONFIG (Paste your free Firebase config object here
-    // when deploying to GitHub Pages, Netlify Drop, or Tiiny.host!)
-    // =========================================================================
-const firebaseConfig = {
+const firebaseConfig = 
   apiKey: "AIzaSyBb2IYN9WzQD-u9oFhvbWSpc9s1lG8gHtU",
   authDomain: "gifttime-1b296.firebaseapp.com",
   databaseURL: "https://gifttime-1b296-default-rtdb.asia-southeast1.firebasedatabase.app",
@@ -583,7 +579,6 @@ const firebaseConfig = {
   storageBucket: "gifttime-1b296.firebasestorage.app",
   messagingSenderId: "37762705724",
   appId: "1:37762705724:web:b1f5519ef2a3b07f14d639"
-};
 
     // Determine Room ID from URL (?room=...)
     const urlParams = new URLSearchParams(window.location.search);
@@ -598,15 +593,15 @@ const firebaseConfig = {
 
     // Default Theme & Texts
     const DEFAULT_THEME = {
-      badge: "🎄 Holiday Exchange Gift 2026",
-      title: "Monito & Monita Slot Draw",
-      tagline: "Spin the holiday reels to secretly draw your gift recipient. Once drawn, they're removed from the pool!",
-      marquee: "★ SPIN TO REVEAL YOUR GIFT RECIPIENT ★",
-      step1: "Step 1: Who is spinning right now?",
+      badge: "It's Gift Time",
+      title: "THE SPIRIT OF CHRISTMAS IS HERE!",
+      tagline: "Spin!",
+      marquee: "★ SPIN ME RIGHT ROUND, BABY ★",
+      step1: "Who is spinning right now?",
       spinBtn: "PULL LEVER TO SPIN",
-      revealHeading: "You Are Secret Santa For...",
+      revealHeading: "DUN DUN DUN...",
       copyBtn: "Copy Link for Next Person",
-      rules: "🎁 Budget: ₱500 / $20 • Wishlist: Something cozy, useful, or delicious!",
+      rules: "🎁 Budget: ₱300",
       bg1: "#7f1d1d",
       bg2: "#14532d",
       accent: "#facc15",
@@ -630,10 +625,10 @@ const firebaseConfig = {
     }
 
     const STARTER_PARTICIPANTS = [
-      { id: "p1", name: "Alex", photo: generateAvatarDataUrl("Alex", "#dc2626"), drawn: false, hasSpun: false },
-      { id: "p2", name: "Jamie", photo: generateAvatarDataUrl("Jamie", "#16a34a"), drawn: false, hasSpun: false },
-      { id: "p3", name: "Sam", photo: generateAvatarDataUrl("Sam", "#d97706"), drawn: false, hasSpun: false },
-      { id: "p4", name: "Taylor", photo: generateAvatarDataUrl("Taylor", "#2563eb"), drawn: false, hasSpun: false }
+      { id: "p1", name: "Joevil", photo: generateAvatarDataUrl("Alex", "#dc2626"), drawn: false, hasSpun: false },
+      { id: "p2", name: "Prince", photo: generateAvatarDataUrl("Jamie", "#16a34a"), drawn: false, hasSpun: false },
+      { id: "p3", name: "Elisha", photo: generateAvatarDataUrl("Sam", "#d97706"), drawn: false, hasSpun: false },
+      { id: "p4", name: "Aura", photo: generateAvatarDataUrl("Taylor", "#2563eb"), drawn: false, hasSpun: false }
     ];
 
     // App State
